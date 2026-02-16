@@ -15,7 +15,10 @@ const poppins = Poppins({
   variable: "--font-poppins",
 });
 
+
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+
   return (
     <html lang="en" className={poppins.variable}>
       <body>
